@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ^ fontawesome => css file -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- ^ bootstrap => css file -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- ^ our main css file -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>To-Do App</title>
+  </head>
+  <body>
+    <div class="added bg-primary" id="toast">
+      Task Added Successfully <i class="fa-regular fa-circle-check"></i>
+    </div>
+    <h1>SIMPLE TO-DO APP</h1>
+    <div class="app container">
+      <header class="gap-5">
+        <input
+          type="text"
+          class="form-control mb-5 flex-grow-1"
+          placeholder="Type Any Task To Do!"
+          id="taskInput"
+          oninput="searchTodo()"
+        />
+        <button class="btn btn-primary" id="addBtn" onclick="addTodo()">
+          ADD
+        </button>
+        <button
+          class="btn btn-warning d-none updateBtn"
+          id="updateBtn"
+          onclick="updateTodo()"
+        >
+          UPDATE
+        </button>
+      </header>
+
+      <div class="todos text-center d-flex flex-column gap-4" id="todos">
+        <!-- <div class="row bg-dark rounded-2 text-white h3 py-3">
+          <div class="col-3">
+            <div class="inner">1</div>
+          </div>
+          <div class="col-6">
+            <div class="inner">Study JavaScript!</div>
+          </div>
+          <div class="col-3">
+            <div class="inner">
+              <i
+                class="fa-regular fa-pen-to-square pointer p-1 text-warning"
+              ></i>
+              <i class="fa-regular fa-trash-can pointer p-1 text-danger"></i>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </div>
+    <!-- ^ bootstrap => js file -->
+    <script src="./js/bootstrap.bundle.js"></script>
+    <!-- ^ our main js file -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
